@@ -1,0 +1,7 @@
+package sv.edu.udb.sistemaescolar2.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import sv.edu.udb.sistemaescolar2.model.Alumno;
+
+public interface AlumnoRepository extends JpaRepository<Alumno, Long> {
+}
